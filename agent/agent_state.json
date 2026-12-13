@@ -1,6 +1,6 @@
 {
  "astrologer in lahore": {
-  "last_run": "2026-12-12",
+  "last_run": "2026-12-13",
   "last_position": 6,
   "last_rating": 4.8,
   "last_reviews": 47,
@@ -11,7 +11,7 @@
   ]
  },
  "zaiqa wala lahore": {
-  "last_run": "2026-12-12",
+  "last_run": "2026-12-13",
   "last_position": null,
   "last_rating": null,
   "last_reviews": null,
@@ -22,45 +22,44 @@
   ]
  },
  "istikhara lahore": {
-  "last_run": "2026-12-12",
+  "last_run": "2026-12-13",
   "last_position": null,
   "last_rating": null,
   "last_reviews": null,
   "top3": [
    "Istikhara aur dua",
-   "Amil Baba Online Istikhara",
-   "Roshni Centre: Rohani ilaj Aur Istikhara"
+   "Roshni Centre: Rohani ilaj Aur Istikhara",
+   "Amil Baba Online Istikhara"
   ]
  },
  "baba numan ali shah": {
-  "last_run": "2026-12-06",
-  "last_position": null,
-  "last_rating": null,
-  "last_reviews": null,
+  "last_run": "2026-12-13",
+  "last_position": 1,
+  "last_rating": 4.8,
+  "last_reviews": 47,
   "top3": [
-   "Shrine of Baba Mansoor Ali Shah Qalander"
+   "Aamil Baba Numan Ali Shah – Spiritual Healer & Astrologer"
   ]
  },
  "kangna lahore": {
-  "last_run": "2026-12-06",
+  "last_run": "2026-12-13",
   "last_position": null,
   "last_rating": null,
   "last_reviews": null,
   "top3": [
-   "Kang",
-   "Kahna Sabzi Mandi, Mawaishi Mandi",
-   "Kahna Lahore"
+   "Gana Khana گاناکھاناکیفے",
+   "Khana Lahore"
   ]
  },
  "numerologist lahore": {
-  "last_run": "2026-12-06",
+  "last_run": "2026-12-13",
   "last_position": 4,
   "last_rating": 4.8,
-  "last_reviews": 48,
+  "last_reviews": 47,
   "top3": [
-   "Asad Raza Palmist - best expert palmist",
    "Dawood Gee Dawood",
-   "Astro Numerologist & Palmist Faisal Imran"
+   "Astro Numerologist & Palmist Faisal Imran",
+   "Asad Raza Palmist - best expert palmist"
   ]
  }
 }
